@@ -1,0 +1,14 @@
+# Core (notebook) - minimum tested versions; the executed Colab run used
+# torch 2.14.1+cu130 / torchvision 0.29.1+cu130 / transformers 5.24.1 (see README),
+# but those Colab builds are not published on PyPI, hence ranges here.
+torch>=2.0
+torchvision>=0.15
+transformers>=4.49
+accelerate
+pandas
+matplotlib
+scikit-learn
+pillow
+
+# Interactive demo (demo_app/)
+streamlit>=1.30

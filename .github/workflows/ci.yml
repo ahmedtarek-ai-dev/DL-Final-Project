@@ -1,0 +1,15 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile demo code and validate notebooks/results
+        run: |
+          python -m py_compile demo_app/app.py demo_app/model_utils.py demo_app/predict.py
+          python -c "import json,glob; [json.load(open(f)) for f in glob.glob('*.ipynb')]; print('notebooks OK')"
+          test -f results/project1/test_results.csv && test -f results/project1/experiments.csv && echo 'results OK'

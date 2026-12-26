@@ -1,0 +1,21 @@
+{
+  "n_train_folder": 12753,
+  "n_test_folder": 3712,
+  "formats": {
+    "PNG": 16465
+  },
+  "width": {
+    "min": 192,
+    "max": 192,
+    "median": 192.0
+  },
+  "height": {
+    "min": 192,
+    "max": 192,
+    "median": 192.0
+  },
+  "most_common_size": [
+    192,
+    192
+  ]
+}

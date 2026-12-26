@@ -1,0 +1,7 @@
+model,accuracy,macro_f1,seconds_per_image,invalid_rate
+custom,0.515894,0.416587,0.001656,NaN
+vgg,0.799300,0.772004,0.009244,NaN
+resnet,0.869881,0.848476,0.006238,NaN
+googlenet,0.818966,0.788660,0.006993,NaN
+ensemble,0.882004,0.865104,0.024132,NaN
+qwen,0.479526,0.418004,1.792122,0.014817
