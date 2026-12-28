@@ -9,6 +9,9 @@ data/
 # Local run folders / working copies
 out_smoke/
 out/
+output/
+.env
+.env.*
 out_colab_full.zip
 *.ipynb_checkpoints/
 # Superseded working documents (final report is in reports/)
