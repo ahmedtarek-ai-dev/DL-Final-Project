@@ -2,6 +2,8 @@
 
 **Deep Learning Final Project · Collaborative Team Project**
 
+[![CI](https://github.com/ahmedtarek-ai-dev/DL-Final-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/ahmedtarek-ai-dev/DL-Final-Project/actions/workflows/ci.yml)
+
 A reproducible image-classification study on the **Petals to the Metal** dataset (104 flower species):
 a CNN trained from scratch vs. three ImageNet-pretrained backbones (VGG16, ResNet50, GoogLeNet),
 a soft-voting CNN ensemble, and zero-shot evaluation of **Qwen2.5-VL-3B-Instruct** under two prompt strategies.
